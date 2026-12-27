@@ -1,0 +1,35 @@
+# Secrets & Environment Files (NEVER COMMIT)
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+*credential*
+*credentials*
+*.pem
+*.key
+
+# Local Databases
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db

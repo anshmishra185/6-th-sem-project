@@ -1,0 +1,54 @@
+/* RailAI 2.0 — Custom Logo & Motion System Styles */
+
+.railai-logo-svg {
+  display: block;
+  overflow: visible;
+  shape-rendering: geometricPrecision;
+  text-rendering: geometricPrecision;
+}
+
+.railai-logo-interactive {
+  cursor: pointer;
+  outline: none;
+  border-radius: 0.75rem;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), filter 0.25s ease;
+}
+
+.railai-logo-interactive:focus-visible {
+  box-shadow: 0 0 0 2px #00d4ff, 0 0 0 5px rgba(0, 212, 255, 0.22);
+}
+
+.railai-logo-interactive:hover .railai-logo-glow {
+  filter: drop-shadow(0 0 10px rgba(0, 212, 255, 0.45));
+}
+
+.railai-wordmark-text {
+  font-family: 'Space Grotesk', 'Sora', 'Inter', system-ui, sans-serif;
+  letter-spacing: -0.03em;
+}
+
+.railai-tagline-text {
+  font-family: 'Inter', system-ui, sans-serif;
+  letter-spacing: 0.16em;
+}
+
+@keyframes railai-subtle-pulse {
+  0%, 100% {
+    opacity: 0.78;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.railai-status-dot {
+  animation: railai-subtle-pulse 2.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .railai-logo-interactive,
+  .railai-status-dot {
+    animation: none !important;
+    transition: none !important;
+  }
+}

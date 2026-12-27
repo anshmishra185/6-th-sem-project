@@ -1,0 +1,11 @@
+data_label,record_id,departure_date,train_number,departure_hour,distance_km,unsupported_weather_note,weather_used_by_model,predicted_class,raw_delayed_probability,model_name,model_version,imputed_feature_count,latency_ms,timestamp
+SYNTHETIC TEST DATA - NOT LIVE RAILWAY DATA,L01,2026-12-26,12473,7,240,Foggy,NO (unsupported feature),On Time,0.2639,LightGBMClassifier,1.0,30,58,2026-12-25T14:31:49.570282+00:00
+SYNTHETIC TEST DATA - NOT LIVE RAILWAY DATA,L02,2026-12-27,12918,15,520,Clear,NO (unsupported feature),On Time,0.3612,LightGBMClassifier,1.0,30,88,2026-12-25T14:31:49.647537+00:00
+SYNTHETIC TEST DATA - NOT LIVE RAILWAY DATA,L03,2026-12-28,14652,20,180,Rainy,NO (unsupported feature),On Time,0.2706,LightGBMClassifier,1.0,30,59,2026-12-25T14:31:49.719105+00:00
+SYNTHETIC TEST DATA - NOT LIVE RAILWAY DATA,L04,2026-12-29,12076,10,410,Cloudy,NO (unsupported feature),On Time,0.2706,LightGBMClassifier,1.0,30,76,2026-12-25T14:31:49.796281+00:00
+SYNTHETIC TEST DATA - NOT LIVE RAILWAY DATA,L05,2026-12-30,12739,18,680,Foggy,NO (unsupported feature),On Time,0.2737,LightGBMClassifier,1.0,30,71,2026-12-25T14:31:49.868009+00:00
+SYNTHETIC TEST DATA - NOT LIVE RAILWAY DATA,L06,2026-12-31,11084,5,130,Clear,NO (unsupported feature),On Time,0.2706,LightGBMClassifier,1.0,30,63,2026-12-25T14:31:49.932364+00:00
+SYNTHETIC TEST DATA - NOT LIVE RAILWAY DATA,L07,2027-01-01,15673,12,570,Rainy,NO (unsupported feature),On Time,0.2436,LightGBMClassifier,1.0,30,88,2026-12-25T14:31:50.005906+00:00
+SYNTHETIC TEST DATA - NOT LIVE RAILWAY DATA,L08,2027-01-02,18256,22,330,Cloudy,NO (unsupported feature),On Time,0.2708,LightGBMClassifier,1.0,30,88,2026-12-25T14:31:50.094800+00:00
+SYNTHETIC TEST DATA - NOT LIVE RAILWAY DATA,L09,2027-01-03,12684,8,750,Foggy,NO (unsupported feature),On Time,0.2217,LightGBMClassifier,1.0,30,87,2026-12-25T14:31:50.186999+00:00
+SYNTHETIC TEST DATA - NOT LIVE RAILWAY DATA,L10,2027-01-04,14572,16,290,Clear,NO (unsupported feature),On Time,0.2436,LightGBMClassifier,1.0,30,88,2026-12-25T14:31:50.275202+00:00

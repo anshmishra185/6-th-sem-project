@@ -1,0 +1,269 @@
+{
+  "task": "regression",
+  "model_key": "catboost",
+  "model_name": "CatBoostRegressor",
+  "model_version": "v1.0",
+  "explainer_method": "TreeSHAP via CatBoost native ShapValues",
+  "output_scale": "minutes (delay duration)",
+  "unit": "minutes",
+  "sample_size": 500,
+  "sampling_method": "Deterministic evenly spaced chronological sample across all 214,247 held-out 2024 journeys (n=500).",
+  "mean_base_value": 95.97836,
+  "max_additivity_error": 3.55e-13,
+  "mean_additivity_error": 5.33e-14,
+  "additivity_verified": true,
+  "feature_importance": [
+    {
+      "rank": 1,
+      "feature": "late_incoming_rake",
+      "mean_abs_shap": 21.36853,
+      "mean_shap": -0.91415
+    },
+    {
+      "rank": 2,
+      "feature": "train_type",
+      "mean_abs_shap": 13.36502,
+      "mean_shap": -1.94117
+    },
+    {
+      "rank": 3,
+      "feature": "season",
+      "mean_abs_shap": 10.06681,
+      "mean_shap": -0.10171
+    },
+    {
+      "rank": 4,
+      "feature": "season_severity_score",
+      "mean_abs_shap": 7.56823,
+      "mean_shap": 0.92906
+    },
+    {
+      "rank": 5,
+      "feature": "route_historical_ontime_pct",
+      "mean_abs_shap": 7.53221,
+      "mean_shap": -0.028
+    },
+    {
+      "rank": 6,
+      "feature": "track_doubled",
+      "mean_abs_shap": 7.29339,
+      "mean_shap": 0.04357
+    },
+    {
+      "rank": 7,
+      "feature": "zone_congestion_index",
+      "mean_abs_shap": 3.66428,
+      "mean_shap": 0.25889
+    },
+    {
+      "rank": 8,
+      "feature": "zone_abbr",
+      "mean_abs_shap": 3.36345,
+      "mean_shap": -0.22835
+    },
+    {
+      "rank": 9,
+      "feature": "loco_age_years",
+      "mean_abs_shap": 3.35454,
+      "mean_shap": -0.25515
+    },
+    {
+      "rank": 10,
+      "feature": "is_rake_shared",
+      "mean_abs_shap": 2.66788,
+      "mean_shap": 0.16842
+    },
+    {
+      "rank": 11,
+      "feature": "has_lhb_coaches",
+      "mean_abs_shap": 2.3591,
+      "mean_shap": -0.26383
+    },
+    {
+      "rank": 12,
+      "feature": "is_monsoon_season",
+      "mean_abs_shap": 2.27028,
+      "mean_shap": 0.2448
+    },
+    {
+      "rank": 13,
+      "feature": "coach_age_years",
+      "mean_abs_shap": 2.13409,
+      "mean_shap": -0.09322
+    },
+    {
+      "rank": 14,
+      "feature": "is_festival_season",
+      "mean_abs_shap": 1.86692,
+      "mean_shap": 0.14692
+    },
+    {
+      "rank": 15,
+      "feature": "is_hdn_route",
+      "mean_abs_shap": 1.76499,
+      "mean_shap": 0.09737
+    },
+    {
+      "rank": 16,
+      "feature": "is_electrified",
+      "mean_abs_shap": 1.5268,
+      "mean_shap": 0.05994
+    },
+    {
+      "rank": 17,
+      "feature": "scheduled_travel_hours",
+      "mean_abs_shap": 1.38126,
+      "mean_shap": -0.06973
+    },
+    {
+      "rank": 18,
+      "feature": "fog_risk_score",
+      "mean_abs_shap": 1.20313,
+      "mean_shap": 0.03211
+    },
+    {
+      "rank": 19,
+      "feature": "zone",
+      "mean_abs_shap": 0.93469,
+      "mean_shap": -0.10852
+    },
+    {
+      "rank": 20,
+      "feature": "traction_type",
+      "mean_abs_shap": 0.91604,
+      "mean_shap": -0.07482
+    },
+    {
+      "rank": 21,
+      "feature": "psr_count",
+      "mean_abs_shap": 0.83208,
+      "mean_shap": 0.02751
+    },
+    {
+      "rank": 22,
+      "feature": "is_night_departure",
+      "mean_abs_shap": 0.7732,
+      "mean_shap": 0.056
+    },
+    {
+      "rank": 23,
+      "feature": "num_scheduled_stops",
+      "mean_abs_shap": 0.57923,
+      "mean_shap": -0.06403
+    },
+    {
+      "rank": 24,
+      "feature": "source_station_category",
+      "mean_abs_shap": 0.51361,
+      "mean_shap": 0.09608
+    },
+    {
+      "rank": 25,
+      "feature": "destination_station_category",
+      "mean_abs_shap": 0.40402,
+      "mean_shap": -0.29183
+    },
+    {
+      "rank": 26,
+      "feature": "maintenance_score",
+      "mean_abs_shap": 0.36138,
+      "mean_shap": -0.01074
+    },
+    {
+      "rank": 27,
+      "feature": "train_number",
+      "mean_abs_shap": 0.33762,
+      "mean_shap": 0.14653
+    },
+    {
+      "rank": 28,
+      "feature": "distance_km",
+      "mean_abs_shap": 0.30076,
+      "mean_shap": -0.09394
+    },
+    {
+      "rank": 29,
+      "feature": "day_of_week",
+      "mean_abs_shap": 0.27211,
+      "mean_shap": -0.00811
+    },
+    {
+      "rank": 30,
+      "feature": "month",
+      "mean_abs_shap": 0.19994,
+      "mean_shap": 0.08387
+    },
+    {
+      "rank": 31,
+      "feature": "is_weekend",
+      "mean_abs_shap": 0.15134,
+      "mean_shap": 0.00044
+    },
+    {
+      "rank": 32,
+      "feature": "seat_utilisation_pct",
+      "mean_abs_shap": 0.14689,
+      "mean_shap": 0.0026
+    },
+    {
+      "rank": 33,
+      "feature": "departure_hour",
+      "mean_abs_shap": 0.12694,
+      "mean_shap": -0.00149
+    },
+    {
+      "rank": 34,
+      "feature": "zone_fog_index",
+      "mean_abs_shap": 0.10413,
+      "mean_shap": -0.01015
+    },
+    {
+      "rank": 35,
+      "feature": "is_fog_risk",
+      "mean_abs_shap": 0.09107,
+      "mean_shap": 0.02456
+    },
+    {
+      "rank": 36,
+      "feature": "is_peak_hour",
+      "mean_abs_shap": 0.08362,
+      "mean_shap": 0.00581
+    },
+    {
+      "rank": 37,
+      "feature": "year",
+      "mean_abs_shap": 0.02856,
+      "mean_shap": 0.02549
+    },
+    {
+      "rank": 38,
+      "feature": "is_circular_route",
+      "mean_abs_shap": 0.02217,
+      "mean_shap": -0.00034
+    },
+    {
+      "rank": 39,
+      "feature": "is_special_train",
+      "mean_abs_shap": 0.00736,
+      "mean_shap": -8e-05
+    },
+    {
+      "rank": 40,
+      "feature": "is_overloaded",
+      "mean_abs_shap": 0.0,
+      "mean_shap": 0.0
+    }
+  ],
+  "plots_available": [
+    "importance_bar",
+    "summary",
+    "beeswarm",
+    "dependence",
+    "waterfall_sample"
+  ],
+  "computed_at": "2026-12-25T16:40:35.638248+00:00",
+  "computed_at_ist": "25-12-2026 22:10",
+  "timezone": "Asia/Kolkata",
+  "elapsed_seconds": 3.42,
+  "disclaimer": "SHAP values explain model behaviour on the configured output scale. They do NOT establish real-world physical causation of railway delays."
+}

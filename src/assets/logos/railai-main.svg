@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" fill="none">
+  <defs>
+    <linearGradient id="rmFrame" x1="8" y1="8" x2="88" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071B35" />
+      <stop offset="100%" stop-color="#102E57" />
+    </linearGradient>
+    <linearGradient id="rmCyan" x1="28" y1="24" x2="68" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D4FF" />
+      <stop offset="100%" stop-color="#145DA0" />
+    </linearGradient>
+  </defs>
+  <!-- Emblem -->
+  <rect x="8" y="8" width="80" height="80" rx="20" fill="url(#rmFrame)" stroke="#145DA0" stroke-width="1.8" />
+  <path d="M24 33 A26 26 0 0 1 72 33" stroke="#00D4FF" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.7" />
+  <path d="M32 56 L36 30 C37.4 24.5 42.2 22 48 22 C53.8 22 58.6 24.5 60 30 L64 56 L58 60 H38 L32 56 Z" stroke="#FFFFFF" stroke-width="2.3" stroke-linejoin="round" />
+  <path d="M37 37.5 L48 34 L59 37.5 L57 42.5 L48 40 L39 42.5 Z" fill="url(#rmCyan)" />
+  <path d="M38 49 L43 49 L48 52.5 L53 49 L58 49" stroke="#00D4FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="48" cy="52.5" r="2.6" fill="#00D4FF" />
+  <path d="M40 60 L28 75 M56 60 L68 75" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M35.5 65.5 H60.5 M31 71 H65" stroke="#B8C5D6" stroke-width="1.7" stroke-linecap="round" />
+  <!-- Wordmark -->
+  <text x="108" y="53" font-family="Space Grotesk, Sora, Inter, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.2" fill="#FFFFFF">Rail<tspan fill="#00D4FF">AI</tspan></text>
+  <rect x="234" y="29" width="40" height="22" rx="6" fill="#00D4FF" fill-opacity="0.14" stroke="#00D4FF" stroke-opacity="0.55" stroke-width="1.2" />
+  <text x="254" y="44" text-anchor="middle" font-family="Space Grotesk, Inter, sans-serif" font-size="12" font-weight="700" fill="#00D4FF">2.0</text>
+  <text x="109" y="72" font-family="Inter, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.7" fill="#B8C5D6">INTELLIGENT RAILWAY PREDICTION PLATFORM</text>
+</svg>

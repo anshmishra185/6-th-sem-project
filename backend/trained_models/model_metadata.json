@@ -1,0 +1,324 @@
+{
+  "model_name": "CatBoostClassifier",
+  "version": "1.0",
+  "task": "classification",
+  "target_column": "is_delayed",
+  "trained_at": "2026-12-24T15:23:20.925540+00:00",
+  "best_iteration": 448,
+  "dataset": {
+    "source_file": "ir_train.csv",
+    "total_csv_rows": 1500000,
+    "train_rows_used": 250000,
+    "val_rows_used": 60000,
+    "test_rows_used": 60000,
+    "split_strategy": "Chronological (Train: 2018\u20132022, Val: 2023, Test: 2024)",
+    "class_balance_full_csv": {
+      "0": 421671,
+      "1": 1078329
+    }
+  },
+  "hyperparameters": {
+    "iterations": 450,
+    "learning_rate": 0.06,
+    "depth": 6,
+    "loss_function": "Logloss",
+    "eval_metric": "AUC",
+    "auto_class_weights": "Balanced",
+    "early_stopping_rounds": 45
+  },
+  "feature_columns": [
+    "train_number",
+    "train_type",
+    "season",
+    "zone",
+    "zone_abbr",
+    "source_station_category",
+    "destination_station_category",
+    "traction_type",
+    "year",
+    "month",
+    "day_of_week",
+    "departure_hour",
+    "is_weekend",
+    "is_night_departure",
+    "is_peak_hour",
+    "is_festival_season",
+    "distance_km",
+    "num_scheduled_stops",
+    "scheduled_travel_hours",
+    "track_doubled",
+    "is_hdn_route",
+    "is_electrified",
+    "psr_count",
+    "is_circular_route",
+    "is_monsoon_season",
+    "is_fog_risk",
+    "fog_risk_score",
+    "zone_fog_index",
+    "zone_congestion_index",
+    "season_severity_score",
+    "loco_age_years",
+    "coach_age_years",
+    "has_lhb_coaches",
+    "is_rake_shared",
+    "maintenance_score",
+    "seat_utilisation_pct",
+    "is_overloaded",
+    "late_incoming_rake",
+    "is_special_train",
+    "route_historical_ontime_pct"
+  ],
+  "categorical_features": [
+    "train_number",
+    "train_type",
+    "season",
+    "zone",
+    "zone_abbr",
+    "source_station_category",
+    "destination_station_category",
+    "traction_type"
+  ],
+  "numeric_features": [
+    "year",
+    "month",
+    "day_of_week",
+    "departure_hour",
+    "is_weekend",
+    "is_night_departure",
+    "is_peak_hour",
+    "is_festival_season",
+    "distance_km",
+    "num_scheduled_stops",
+    "scheduled_travel_hours",
+    "track_doubled",
+    "is_hdn_route",
+    "is_electrified",
+    "psr_count",
+    "is_circular_route",
+    "is_monsoon_season",
+    "is_fog_risk",
+    "fog_risk_score",
+    "zone_fog_index",
+    "zone_congestion_index",
+    "season_severity_score",
+    "loco_age_years",
+    "coach_age_years",
+    "has_lhb_coaches",
+    "is_rake_shared",
+    "maintenance_score",
+    "seat_utilisation_pct",
+    "is_overloaded",
+    "late_incoming_rake",
+    "is_special_train",
+    "route_historical_ontime_pct"
+  ],
+  "excluded_columns": [
+    "journey_id",
+    "departure_date",
+    "primary_delay_cause",
+    "delay_minutes",
+    "is_delayed"
+  ],
+  "training_feature_defaults": {
+    "train_number": "12598",
+    "train_type": "Mail/Express",
+    "season": "Monsoon",
+    "zone": "South Western Railway (SWR)",
+    "zone_abbr": "SWR",
+    "source_station_category": "C",
+    "destination_station_category": "C",
+    "traction_type": "Electric (25kV AC)",
+    "year": 2022.0,
+    "month": 8.0,
+    "day_of_week": 3.0,
+    "departure_hour": 14.0,
+    "is_weekend": 0.0,
+    "is_night_departure": 0.0,
+    "is_peak_hour": 0.0,
+    "is_festival_season": 0.0,
+    "distance_km": 544.0,
+    "num_scheduled_stops": 12.0,
+    "scheduled_travel_hours": 9.63,
+    "track_doubled": 1.0,
+    "is_hdn_route": 0.0,
+    "is_electrified": 1.0,
+    "psr_count": 3.0,
+    "is_circular_route": 0.0,
+    "is_monsoon_season": 0.0,
+    "is_fog_risk": 0.0,
+    "fog_risk_score": 0.0,
+    "zone_fog_index": 0.22,
+    "zone_congestion_index": 0.75,
+    "season_severity_score": 0.65,
+    "loco_age_years": 13.4,
+    "coach_age_years": 21.4,
+    "has_lhb_coaches": 1.0,
+    "is_rake_shared": 0.0,
+    "maintenance_score": 6.5,
+    "seat_utilisation_pct": 73.5,
+    "is_overloaded": 0.0,
+    "late_incoming_rake": 0.0,
+    "is_special_train": 0.0,
+    "route_historical_ontime_pct": 63.3
+  },
+  "zone_lookup": {
+    "CR": {
+      "zone": "Central Railway (CR)",
+      "zone_fog_index": 0.05,
+      "zone_congestion_index": 0.85
+    },
+    "ECR": {
+      "zone": "East Central Railway (ECR)",
+      "zone_fog_index": 0.55,
+      "zone_congestion_index": 0.88
+    },
+    "ECOR": {
+      "zone": "East Coast Railway (ECoR)",
+      "zone_fog_index": 0.18,
+      "zone_congestion_index": 0.7
+    },
+    "ER": {
+      "zone": "Eastern Railway (ER)",
+      "zone_fog_index": 0.32,
+      "zone_congestion_index": 0.95
+    },
+    "NCR": {
+      "zone": "North Central Railway (NCR)",
+      "zone_fog_index": 0.82,
+      "zone_congestion_index": 0.9
+    },
+    "NER": {
+      "zone": "North Eastern Railway (NER)",
+      "zone_fog_index": 0.78,
+      "zone_congestion_index": 0.82
+    },
+    "NFR": {
+      "zone": "Northeast Frontier Railway (NFR)",
+      "zone_fog_index": 0.22,
+      "zone_congestion_index": 0.58
+    },
+    "NR": {
+      "zone": "Northern Railway (NR)",
+      "zone_fog_index": 0.88,
+      "zone_congestion_index": 0.92
+    },
+    "NWR": {
+      "zone": "North Western Railway (NWR)",
+      "zone_fog_index": 0.58,
+      "zone_congestion_index": 0.75
+    },
+    "SCR": {
+      "zone": "South Central Railway (SCR)",
+      "zone_fog_index": 0.04,
+      "zone_congestion_index": 0.72
+    },
+    "SECR": {
+      "zone": "South East Central Railway (SECR)",
+      "zone_fog_index": 0.28,
+      "zone_congestion_index": 0.68
+    },
+    "SER": {
+      "zone": "South Eastern Railway (SER)",
+      "zone_fog_index": 0.22,
+      "zone_congestion_index": 0.74
+    },
+    "SR": {
+      "zone": "Southern Railway (SR)",
+      "zone_fog_index": 0.02,
+      "zone_congestion_index": 0.65
+    },
+    "SWR": {
+      "zone": "South Western Railway (SWR)",
+      "zone_fog_index": 0.02,
+      "zone_congestion_index": 0.6
+    },
+    "WCR": {
+      "zone": "West Central Railway (WCR)",
+      "zone_fog_index": 0.42,
+      "zone_congestion_index": 0.8
+    },
+    "WR": {
+      "zone": "Western Railway (WR)",
+      "zone_fog_index": 0.05,
+      "zone_congestion_index": 0.83
+    }
+  },
+  "validation_metrics": {
+    "accuracy": 0.8379,
+    "precision": 0.9349,
+    "recall": 0.8321,
+    "f1_score": 0.8805,
+    "roc_auc": 0.9235,
+    "confusion_matrix": {
+      "true_negative": 14429,
+      "false_positive": 2497,
+      "false_negative": 7231,
+      "true_positive": 35843
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.8368,
+    "precision": 0.9348,
+    "recall": 0.831,
+    "f1_score": 0.8798,
+    "roc_auc": 0.9224,
+    "confusion_matrix": {
+      "true_negative": 14348,
+      "false_positive": 2502,
+      "false_negative": 7292,
+      "true_positive": 35858
+    }
+  },
+  "feature_importance_gain": [
+    {
+      "feature": "late_incoming_rake",
+      "importance": 0.2364
+    },
+    {
+      "feature": "route_historical_ontime_pct",
+      "importance": 0.1504
+    },
+    {
+      "feature": "train_type",
+      "importance": 0.0987
+    },
+    {
+      "feature": "track_doubled",
+      "importance": 0.0938
+    },
+    {
+      "feature": "season",
+      "importance": 0.0928
+    },
+    {
+      "feature": "season_severity_score",
+      "importance": 0.0713
+    },
+    {
+      "feature": "loco_age_years",
+      "importance": 0.0373
+    },
+    {
+      "feature": "zone",
+      "importance": 0.0269
+    },
+    {
+      "feature": "traction_type",
+      "importance": 0.018
+    },
+    {
+      "feature": "fog_risk_score",
+      "importance": 0.0171
+    },
+    {
+      "feature": "coach_age_years",
+      "importance": 0.0168
+    },
+    {
+      "feature": "zone_congestion_index",
+      "importance": 0.0157
+    }
+  ],
+  "is_calibrated": false,
+  "notes": "First real RailAI 2.0 ML model (CatBoostClassifier ONLY). No XGBoost, LightGBM, regression, SHAP, or probability calibration implemented in this phase."
+}

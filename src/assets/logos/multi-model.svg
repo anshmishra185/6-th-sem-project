@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none">
+  <rect x="4" y="4" width="88" height="88" rx="22" fill="#071B35" stroke="#145DA0" stroke-width="1.8" />
+  <!-- Connecting triad -->
+  <path d="M48 24 L26 65 L70 65 Z" stroke="#145DA0" stroke-width="1.8" stroke-linejoin="round" />
+  <path d="M48 24 L48 51 M26 65 L48 51 M70 65 L48 51" stroke="#B8C5D6" stroke-width="1.8" stroke-linecap="round" />
+  <!-- Selected-model halo -->
+  <circle cx="48" cy="24" r="14" stroke="#00D4FF" stroke-width="1.8" stroke-dasharray="4 3" />
+  <!-- CatBoost node (Hexagon - top selected) -->
+  <path d="M48 15 L56 19.5 V28.5 L48 33 L40 28.5 V19.5 Z" fill="#091629" stroke="#00D4FF" stroke-width="2.4" stroke-linejoin="round" />
+  <!-- XGBoost node (Diamond - bottom left) -->
+  <path d="M26 55 L35 65 L26 75 L17 65 Z" fill="#091629" stroke="#145DA0" stroke-width="2.2" stroke-linejoin="round" />
+  <!-- LightGBM node (Rounded triangle - bottom right) -->
+  <path d="M70 56 L79 71 H61 Z" fill="#091629" stroke="#8B5CF6" stroke-width="2.2" stroke-linejoin="round" />
+  <!-- Central comparison prism -->
+  <circle cx="48" cy="51" r="7.5" fill="#071B35" stroke="#FFFFFF" stroke-width="2" />
+  <path d="M44.5 51 H51.5 M48 47.5 V54.5" stroke="#00D4FF" stroke-width="2" stroke-linecap="round" />
+</svg>

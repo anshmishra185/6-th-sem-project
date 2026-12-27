@@ -1,0 +1,38 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: railai_postgres
+    environment:
+      POSTGRES_DB: railai_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: change_me
+    ports:
+      - "5432:5432"
+    volumes:
+      - railai_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d railai_db"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  backend:
+    build: .
+    container_name: railai_backend
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      APP_NAME: RailAI 2.0 Backend API
+      ENVIRONMENT: production
+      DATABASE_URL: postgresql+psycopg://postgres:change_me@postgres:5432/railai_db
+      DATASET_DIR: /app/dataset
+      MAX_ANALYTICS_ROWS: "100000"
+      CORS_ORIGINS: http://localhost:5173,http://127.0.0.1:5173
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./dataset:/app/dataset:ro
+
+volumes:
+  railai_pgdata:

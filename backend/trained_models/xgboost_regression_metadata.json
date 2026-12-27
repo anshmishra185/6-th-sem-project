@@ -1,0 +1,1358 @@
+{
+  "model_key": "xgboost",
+  "model_name": "XGBoostRegressor",
+  "version": "1.0",
+  "task": "regression",
+  "target_column": "delay_minutes",
+  "target_unit": "minutes",
+  "trained_at": "2026-12-25T15:46:54.874210+00:00",
+  "training_time_seconds": 10.39,
+  "batch_inference_ms_214k": 263.6,
+  "best_iteration": 386,
+  "hyperparameters": {
+    "objective": "reg:squarederror",
+    "eval_metric": "rmse",
+    "n_estimators": 1000,
+    "learning_rate": 0.05,
+    "max_depth": 6,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 5,
+    "reg_alpha": 0.1,
+    "reg_lambda": 1.0,
+    "tree_method": "hist",
+    "early_stopping_rounds": 50,
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "dataset": {
+    "source_file": "ir_train.csv",
+    "total_csv_rows": 1500000,
+    "train_rows_used": 250000,
+    "val_rows_used": 60000,
+    "test_rows_used": 214247,
+    "split_strategy": "Chronological (Train: 2018\u20132022 tail 250k, Val: 2023 tail 60k, Test: full 2024 214,247)",
+    "target_stats_full_csv": {
+      "min": 0.0,
+      "max": 579.0,
+      "mean": 97.73,
+      "median": 111.0,
+      "std": 66.17,
+      "zero_count": 28003
+    },
+    "target_stats_test_2024": {
+      "min": 0.0,
+      "max": 522.0,
+      "mean": 97.7,
+      "median": 111.0,
+      "std": 66.1
+    }
+  },
+  "feature_columns": [
+    "train_number",
+    "train_type",
+    "season",
+    "zone",
+    "zone_abbr",
+    "source_station_category",
+    "destination_station_category",
+    "traction_type",
+    "year",
+    "month",
+    "day_of_week",
+    "departure_hour",
+    "is_weekend",
+    "is_night_departure",
+    "is_peak_hour",
+    "is_festival_season",
+    "distance_km",
+    "num_scheduled_stops",
+    "scheduled_travel_hours",
+    "track_doubled",
+    "is_hdn_route",
+    "is_electrified",
+    "psr_count",
+    "is_circular_route",
+    "is_monsoon_season",
+    "is_fog_risk",
+    "fog_risk_score",
+    "zone_fog_index",
+    "zone_congestion_index",
+    "season_severity_score",
+    "loco_age_years",
+    "coach_age_years",
+    "has_lhb_coaches",
+    "is_rake_shared",
+    "maintenance_score",
+    "seat_utilisation_pct",
+    "is_overloaded",
+    "late_incoming_rake",
+    "is_special_train",
+    "route_historical_ontime_pct"
+  ],
+  "categorical_features": [
+    "train_number",
+    "train_type",
+    "season",
+    "zone",
+    "zone_abbr",
+    "source_station_category",
+    "destination_station_category",
+    "traction_type"
+  ],
+  "numeric_features": [
+    "year",
+    "month",
+    "day_of_week",
+    "departure_hour",
+    "is_weekend",
+    "is_night_departure",
+    "is_peak_hour",
+    "is_festival_season",
+    "distance_km",
+    "num_scheduled_stops",
+    "scheduled_travel_hours",
+    "track_doubled",
+    "is_hdn_route",
+    "is_electrified",
+    "psr_count",
+    "is_circular_route",
+    "is_monsoon_season",
+    "is_fog_risk",
+    "fog_risk_score",
+    "zone_fog_index",
+    "zone_congestion_index",
+    "season_severity_score",
+    "loco_age_years",
+    "coach_age_years",
+    "has_lhb_coaches",
+    "is_rake_shared",
+    "maintenance_score",
+    "seat_utilisation_pct",
+    "is_overloaded",
+    "late_incoming_rake",
+    "is_special_train",
+    "route_historical_ontime_pct"
+  ],
+  "excluded_columns": [
+    "journey_id",
+    "departure_date",
+    "primary_delay_cause",
+    "is_delayed",
+    "delay_minutes"
+  ],
+  "training_feature_defaults": {
+    "train_number": "12598",
+    "train_type": "Mail/Express",
+    "season": "Monsoon",
+    "zone": "South Western Railway (SWR)",
+    "zone_abbr": "SWR",
+    "source_station_category": "C",
+    "destination_station_category": "C",
+    "traction_type": "Electric (25kV AC)",
+    "year": 2022.0,
+    "month": 8.0,
+    "day_of_week": 3.0,
+    "departure_hour": 14.0,
+    "is_weekend": 0.0,
+    "is_night_departure": 0.0,
+    "is_peak_hour": 0.0,
+    "is_festival_season": 0.0,
+    "distance_km": 544.0,
+    "num_scheduled_stops": 12.0,
+    "scheduled_travel_hours": 9.63,
+    "track_doubled": 1.0,
+    "is_hdn_route": 0.0,
+    "is_electrified": 1.0,
+    "psr_count": 3.0,
+    "is_circular_route": 0.0,
+    "is_monsoon_season": 0.0,
+    "is_fog_risk": 0.0,
+    "fog_risk_score": 0.0,
+    "zone_fog_index": 0.22,
+    "zone_congestion_index": 0.75,
+    "season_severity_score": 0.65,
+    "loco_age_years": 13.4,
+    "coach_age_years": 21.4,
+    "has_lhb_coaches": 1.0,
+    "is_rake_shared": 0.0,
+    "maintenance_score": 6.5,
+    "seat_utilisation_pct": 73.5,
+    "is_overloaded": 0.0,
+    "late_incoming_rake": 0.0,
+    "is_special_train": 0.0,
+    "route_historical_ontime_pct": 63.3
+  },
+  "zone_lookup": {
+    "CR": {
+      "zone": "Central Railway (CR)",
+      "zone_fog_index": 0.05,
+      "zone_congestion_index": 0.85
+    },
+    "ECR": {
+      "zone": "East Central Railway (ECR)",
+      "zone_fog_index": 0.55,
+      "zone_congestion_index": 0.88
+    },
+    "ECOR": {
+      "zone": "East Coast Railway (ECoR)",
+      "zone_fog_index": 0.18,
+      "zone_congestion_index": 0.7
+    },
+    "ER": {
+      "zone": "Eastern Railway (ER)",
+      "zone_fog_index": 0.32,
+      "zone_congestion_index": 0.95
+    },
+    "NCR": {
+      "zone": "North Central Railway (NCR)",
+      "zone_fog_index": 0.82,
+      "zone_congestion_index": 0.9
+    },
+    "NER": {
+      "zone": "North Eastern Railway (NER)",
+      "zone_fog_index": 0.78,
+      "zone_congestion_index": 0.82
+    },
+    "NFR": {
+      "zone": "Northeast Frontier Railway (NFR)",
+      "zone_fog_index": 0.22,
+      "zone_congestion_index": 0.58
+    },
+    "NR": {
+      "zone": "Northern Railway (NR)",
+      "zone_fog_index": 0.88,
+      "zone_congestion_index": 0.92
+    },
+    "NWR": {
+      "zone": "North Western Railway (NWR)",
+      "zone_fog_index": 0.58,
+      "zone_congestion_index": 0.75
+    },
+    "SCR": {
+      "zone": "South Central Railway (SCR)",
+      "zone_fog_index": 0.04,
+      "zone_congestion_index": 0.72
+    },
+    "SECR": {
+      "zone": "South East Central Railway (SECR)",
+      "zone_fog_index": 0.28,
+      "zone_congestion_index": 0.68
+    },
+    "SER": {
+      "zone": "South Eastern Railway (SER)",
+      "zone_fog_index": 0.22,
+      "zone_congestion_index": 0.74
+    },
+    "SR": {
+      "zone": "Southern Railway (SR)",
+      "zone_fog_index": 0.02,
+      "zone_congestion_index": 0.65
+    },
+    "SWR": {
+      "zone": "South Western Railway (SWR)",
+      "zone_fog_index": 0.02,
+      "zone_congestion_index": 0.6
+    },
+    "WCR": {
+      "zone": "West Central Railway (WCR)",
+      "zone_fog_index": 0.42,
+      "zone_congestion_index": 0.8
+    },
+    "WR": {
+      "zone": "Western Railway (WR)",
+      "zone_fog_index": 0.05,
+      "zone_congestion_index": 0.83
+    }
+  },
+  "train_metrics": {
+    "mae": 33.542,
+    "rmse": 45.708,
+    "r2": 0.528,
+    "median_ae": 24.565,
+    "mean_actual": 95.98,
+    "mean_predicted": 96.1,
+    "within_15m_pct": 32.35,
+    "within_30m_pct": 58.83,
+    "within_60m_pct": 83.22,
+    "over_60m_pct": 16.78
+  },
+  "validation_metrics": {
+    "mae": 36.195,
+    "rmse": 48.816,
+    "r2": 0.4829,
+    "median_ae": 26.859,
+    "mean_actual": 86.35,
+    "mean_predicted": 86.7,
+    "within_15m_pct": 30.4,
+    "within_30m_pct": 54.46,
+    "within_60m_pct": 80.73,
+    "over_60m_pct": 19.27
+  },
+  "test_metrics": {
+    "mae": 34.027,
+    "rmse": 46.575,
+    "r2": 0.5035,
+    "median_ae": 24.78,
+    "mean_actual": 97.7,
+    "mean_predicted": 97.88,
+    "within_15m_pct": 31.98,
+    "within_30m_pct": 58.57,
+    "within_60m_pct": 82.82,
+    "over_60m_pct": 17.18
+  },
+  "diagnostics": {
+    "actual_vs_predicted_sample": [
+      {
+        "actual": 4.0,
+        "predicted": 110.1,
+        "residual": -106.1
+      },
+      {
+        "actual": 117.0,
+        "predicted": 161.9,
+        "residual": -44.9
+      },
+      {
+        "actual": 0.0,
+        "predicted": 69.1,
+        "residual": -69.1
+      },
+      {
+        "actual": 121.0,
+        "predicted": 143.7,
+        "residual": -22.7
+      },
+      {
+        "actual": 119.0,
+        "predicted": 142.3,
+        "residual": -23.3
+      },
+      {
+        "actual": 137.0,
+        "predicted": 145.9,
+        "residual": -8.9
+      },
+      {
+        "actual": 7.0,
+        "predicted": 87.9,
+        "residual": -80.9
+      },
+      {
+        "actual": 2.0,
+        "predicted": 79.6,
+        "residual": -77.6
+      },
+      {
+        "actual": 281.0,
+        "predicted": 112.0,
+        "residual": 169.0
+      },
+      {
+        "actual": 14.0,
+        "predicted": 78.7,
+        "residual": -64.7
+      },
+      {
+        "actual": 116.0,
+        "predicted": 87.8,
+        "residual": 28.2
+      },
+      {
+        "actual": 174.0,
+        "predicted": 160.7,
+        "residual": 13.3
+      },
+      {
+        "actual": 173.0,
+        "predicted": 132.2,
+        "residual": 40.8
+      },
+      {
+        "actual": 4.0,
+        "predicted": 36.6,
+        "residual": -32.6
+      },
+      {
+        "actual": 146.0,
+        "predicted": 163.8,
+        "residual": -17.8
+      },
+      {
+        "actual": 158.0,
+        "predicted": 167.2,
+        "residual": -9.2
+      },
+      {
+        "actual": 139.0,
+        "predicted": 171.7,
+        "residual": -32.7
+      },
+      {
+        "actual": 7.0,
+        "predicted": 87.4,
+        "residual": -80.4
+      },
+      {
+        "actual": 119.0,
+        "predicted": 103.7,
+        "residual": 15.3
+      },
+      {
+        "actual": 101.0,
+        "predicted": 117.9,
+        "residual": -16.9
+      },
+      {
+        "actual": 107.0,
+        "predicted": 122.7,
+        "residual": -15.7
+      },
+      {
+        "actual": 6.0,
+        "predicted": 85.2,
+        "residual": -79.2
+      },
+      {
+        "actual": 11.0,
+        "predicted": 85.0,
+        "residual": -74.0
+      },
+      {
+        "actual": 194.0,
+        "predicted": 168.2,
+        "residual": 25.8
+      },
+      {
+        "actual": 115.0,
+        "predicted": 56.8,
+        "residual": 58.2
+      },
+      {
+        "actual": 7.0,
+        "predicted": 52.3,
+        "residual": -45.3
+      },
+      {
+        "actual": 129.0,
+        "predicted": 47.9,
+        "residual": 81.1
+      },
+      {
+        "actual": 106.0,
+        "predicted": 124.2,
+        "residual": -18.2
+      },
+      {
+        "actual": 1.0,
+        "predicted": 42.4,
+        "residual": -41.4
+      },
+      {
+        "actual": 163.0,
+        "predicted": 95.5,
+        "residual": 67.5
+      },
+      {
+        "actual": 12.0,
+        "predicted": 22.4,
+        "residual": -10.4
+      },
+      {
+        "actual": 110.0,
+        "predicted": 118.5,
+        "residual": -8.5
+      },
+      {
+        "actual": 100.0,
+        "predicted": 32.8,
+        "residual": 67.2
+      },
+      {
+        "actual": 99.0,
+        "predicted": 109.1,
+        "residual": -10.1
+      },
+      {
+        "actual": 127.0,
+        "predicted": 109.2,
+        "residual": 17.8
+      },
+      {
+        "actual": 178.0,
+        "predicted": 163.4,
+        "residual": 14.6
+      },
+      {
+        "actual": 1.0,
+        "predicted": 70.7,
+        "residual": -69.7
+      },
+      {
+        "actual": 116.0,
+        "predicted": 68.9,
+        "residual": 47.1
+      },
+      {
+        "actual": 92.0,
+        "predicted": 110.3,
+        "residual": -18.3
+      },
+      {
+        "actual": 11.0,
+        "predicted": 13.4,
+        "residual": -2.4
+      },
+      {
+        "actual": 8.0,
+        "predicted": 50.0,
+        "residual": -42.0
+      },
+      {
+        "actual": 11.0,
+        "predicted": 61.4,
+        "residual": -50.4
+      },
+      {
+        "actual": 12.0,
+        "predicted": 19.4,
+        "residual": -7.4
+      },
+      {
+        "actual": 11.0,
+        "predicted": 65.6,
+        "residual": -54.6
+      },
+      {
+        "actual": 148.0,
+        "predicted": 130.7,
+        "residual": 17.3
+      },
+      {
+        "actual": 120.0,
+        "predicted": 125.8,
+        "residual": -5.8
+      },
+      {
+        "actual": 107.0,
+        "predicted": 86.8,
+        "residual": 20.2
+      },
+      {
+        "actual": 111.0,
+        "predicted": 49.3,
+        "residual": 61.7
+      },
+      {
+        "actual": 3.0,
+        "predicted": 45.2,
+        "residual": -42.2
+      },
+      {
+        "actual": 1.0,
+        "predicted": 0.0,
+        "residual": 1.0
+      },
+      {
+        "actual": 154.0,
+        "predicted": 54.1,
+        "residual": 99.9
+      },
+      {
+        "actual": 133.0,
+        "predicted": 88.2,
+        "residual": 44.8
+      },
+      {
+        "actual": 128.0,
+        "predicted": 159.4,
+        "residual": -31.4
+      },
+      {
+        "actual": 6.0,
+        "predicted": 18.9,
+        "residual": -12.9
+      },
+      {
+        "actual": 1.0,
+        "predicted": 107.3,
+        "residual": -106.3
+      },
+      {
+        "actual": 95.0,
+        "predicted": 95.4,
+        "residual": -0.4
+      },
+      {
+        "actual": 14.0,
+        "predicted": 29.8,
+        "residual": -15.8
+      },
+      {
+        "actual": 0.0,
+        "predicted": 77.7,
+        "residual": -77.7
+      },
+      {
+        "actual": 5.0,
+        "predicted": 5.3,
+        "residual": -0.3
+      },
+      {
+        "actual": 6.0,
+        "predicted": 1.9,
+        "residual": 4.1
+      },
+      {
+        "actual": 165.0,
+        "predicted": 95.9,
+        "residual": 69.1
+      },
+      {
+        "actual": 175.0,
+        "predicted": 147.1,
+        "residual": 27.9
+      },
+      {
+        "actual": 138.0,
+        "predicted": 155.8,
+        "residual": -17.8
+      },
+      {
+        "actual": 1.0,
+        "predicted": 83.6,
+        "residual": -82.6
+      },
+      {
+        "actual": 114.0,
+        "predicted": 148.3,
+        "residual": -34.3
+      },
+      {
+        "actual": 167.0,
+        "predicted": 70.1,
+        "residual": 96.9
+      },
+      {
+        "actual": 2.0,
+        "predicted": 5.5,
+        "residual": -3.5
+      },
+      {
+        "actual": 97.0,
+        "predicted": 103.1,
+        "residual": -6.1
+      },
+      {
+        "actual": 130.0,
+        "predicted": 67.1,
+        "residual": 62.9
+      },
+      {
+        "actual": 148.0,
+        "predicted": 58.2,
+        "residual": 89.8
+      },
+      {
+        "actual": 156.0,
+        "predicted": 139.6,
+        "residual": 16.4
+      },
+      {
+        "actual": 136.0,
+        "predicted": 39.7,
+        "residual": 96.3
+      },
+      {
+        "actual": 145.0,
+        "predicted": 165.0,
+        "residual": -20.0
+      },
+      {
+        "actual": 158.0,
+        "predicted": 133.7,
+        "residual": 24.3
+      },
+      {
+        "actual": 190.0,
+        "predicted": 74.0,
+        "residual": 116.0
+      },
+      {
+        "actual": 300.0,
+        "predicted": 164.6,
+        "residual": 135.4
+      },
+      {
+        "actual": 173.0,
+        "predicted": 141.5,
+        "residual": 31.5
+      },
+      {
+        "actual": 121.0,
+        "predicted": 100.0,
+        "residual": 21.0
+      },
+      {
+        "actual": 147.0,
+        "predicted": 146.0,
+        "residual": 1.0
+      },
+      {
+        "actual": 99.0,
+        "predicted": 114.4,
+        "residual": -15.4
+      },
+      {
+        "actual": 112.0,
+        "predicted": 142.0,
+        "residual": -30.0
+      },
+      {
+        "actual": 177.0,
+        "predicted": 129.4,
+        "residual": 47.6
+      },
+      {
+        "actual": 147.0,
+        "predicted": 124.7,
+        "residual": 22.3
+      },
+      {
+        "actual": 165.0,
+        "predicted": 127.7,
+        "residual": 37.3
+      },
+      {
+        "actual": 135.0,
+        "predicted": 132.8,
+        "residual": 2.2
+      },
+      {
+        "actual": 103.0,
+        "predicted": 75.7,
+        "residual": 27.3
+      },
+      {
+        "actual": 160.0,
+        "predicted": 158.2,
+        "residual": 1.8
+      },
+      {
+        "actual": 140.0,
+        "predicted": 116.3,
+        "residual": 23.7
+      },
+      {
+        "actual": 190.0,
+        "predicted": 159.9,
+        "residual": 30.1
+      },
+      {
+        "actual": 182.0,
+        "predicted": 174.2,
+        "residual": 7.8
+      },
+      {
+        "actual": 208.0,
+        "predicted": 160.5,
+        "residual": 47.5
+      },
+      {
+        "actual": 109.0,
+        "predicted": 116.3,
+        "residual": -7.3
+      },
+      {
+        "actual": 139.0,
+        "predicted": 86.6,
+        "residual": 52.4
+      },
+      {
+        "actual": 73.0,
+        "predicted": 98.1,
+        "residual": -25.1
+      },
+      {
+        "actual": 187.0,
+        "predicted": 135.9,
+        "residual": 51.1
+      },
+      {
+        "actual": 152.0,
+        "predicted": 161.2,
+        "residual": -9.2
+      },
+      {
+        "actual": 183.0,
+        "predicted": 149.1,
+        "residual": 33.9
+      },
+      {
+        "actual": 142.0,
+        "predicted": 110.5,
+        "residual": 31.5
+      },
+      {
+        "actual": 122.0,
+        "predicted": 96.4,
+        "residual": 25.6
+      },
+      {
+        "actual": 211.0,
+        "predicted": 153.0,
+        "residual": 58.0
+      },
+      {
+        "actual": 119.0,
+        "predicted": 115.5,
+        "residual": 3.5
+      },
+      {
+        "actual": 115.0,
+        "predicted": 115.7,
+        "residual": -0.7
+      },
+      {
+        "actual": 127.0,
+        "predicted": 133.9,
+        "residual": -6.9
+      },
+      {
+        "actual": 204.0,
+        "predicted": 130.2,
+        "residual": 73.8
+      },
+      {
+        "actual": 118.0,
+        "predicted": 134.2,
+        "residual": -16.2
+      },
+      {
+        "actual": 128.0,
+        "predicted": 124.5,
+        "residual": 3.5
+      },
+      {
+        "actual": 107.0,
+        "predicted": 144.3,
+        "residual": -37.3
+      },
+      {
+        "actual": 141.0,
+        "predicted": 162.5,
+        "residual": -21.5
+      },
+      {
+        "actual": 1.0,
+        "predicted": 93.9,
+        "residual": -92.9
+      },
+      {
+        "actual": 177.0,
+        "predicted": 180.8,
+        "residual": -3.8
+      },
+      {
+        "actual": 92.0,
+        "predicted": 110.8,
+        "residual": -18.8
+      },
+      {
+        "actual": 152.0,
+        "predicted": 114.2,
+        "residual": 37.8
+      },
+      {
+        "actual": 165.0,
+        "predicted": 160.0,
+        "residual": 5.0
+      },
+      {
+        "actual": 126.0,
+        "predicted": 158.5,
+        "residual": -32.5
+      },
+      {
+        "actual": 99.0,
+        "predicted": 113.5,
+        "residual": -14.5
+      },
+      {
+        "actual": 123.0,
+        "predicted": 108.8,
+        "residual": 14.2
+      },
+      {
+        "actual": 148.0,
+        "predicted": 129.8,
+        "residual": 18.2
+      },
+      {
+        "actual": 10.0,
+        "predicted": 65.9,
+        "residual": -55.9
+      },
+      {
+        "actual": 162.0,
+        "predicted": 132.7,
+        "residual": 29.3
+      },
+      {
+        "actual": 97.0,
+        "predicted": 122.2,
+        "residual": -25.2
+      },
+      {
+        "actual": 141.0,
+        "predicted": 122.7,
+        "residual": 18.3
+      },
+      {
+        "actual": 138.0,
+        "predicted": 142.9,
+        "residual": -4.9
+      },
+      {
+        "actual": 100.0,
+        "predicted": 136.0,
+        "residual": -36.0
+      },
+      {
+        "actual": 141.0,
+        "predicted": 161.0,
+        "residual": -20.0
+      },
+      {
+        "actual": 6.0,
+        "predicted": 42.8,
+        "residual": -36.8
+      },
+      {
+        "actual": 125.0,
+        "predicted": 154.2,
+        "residual": -29.2
+      },
+      {
+        "actual": 109.0,
+        "predicted": 74.6,
+        "residual": 34.4
+      },
+      {
+        "actual": 149.0,
+        "predicted": 157.6,
+        "residual": -8.6
+      },
+      {
+        "actual": 104.0,
+        "predicted": 138.9,
+        "residual": -34.9
+      },
+      {
+        "actual": 125.0,
+        "predicted": 143.2,
+        "residual": -18.2
+      },
+      {
+        "actual": 126.0,
+        "predicted": 125.8,
+        "residual": 0.2
+      },
+      {
+        "actual": 111.0,
+        "predicted": 98.6,
+        "residual": 12.4
+      },
+      {
+        "actual": 103.0,
+        "predicted": 75.1,
+        "residual": 27.9
+      },
+      {
+        "actual": 120.0,
+        "predicted": 135.1,
+        "residual": -15.1
+      },
+      {
+        "actual": 176.0,
+        "predicted": 126.4,
+        "residual": 49.6
+      },
+      {
+        "actual": 7.0,
+        "predicted": 17.6,
+        "residual": -10.6
+      },
+      {
+        "actual": 10.0,
+        "predicted": 36.4,
+        "residual": -26.4
+      },
+      {
+        "actual": 13.0,
+        "predicted": 23.8,
+        "residual": -10.8
+      },
+      {
+        "actual": 3.0,
+        "predicted": 24.3,
+        "residual": -21.3
+      },
+      {
+        "actual": 130.0,
+        "predicted": 100.7,
+        "residual": 29.3
+      },
+      {
+        "actual": 0.0,
+        "predicted": 18.4,
+        "residual": -18.4
+      },
+      {
+        "actual": 115.0,
+        "predicted": 151.4,
+        "residual": -36.4
+      },
+      {
+        "actual": 12.0,
+        "predicted": 19.3,
+        "residual": -7.3
+      },
+      {
+        "actual": 91.0,
+        "predicted": 96.7,
+        "residual": -5.7
+      },
+      {
+        "actual": 76.0,
+        "predicted": 31.7,
+        "residual": 44.3
+      },
+      {
+        "actual": 5.0,
+        "predicted": 117.3,
+        "residual": -112.3
+      },
+      {
+        "actual": 183.0,
+        "predicted": 137.5,
+        "residual": 45.5
+      },
+      {
+        "actual": 128.0,
+        "predicted": 116.5,
+        "residual": 11.5
+      },
+      {
+        "actual": 117.0,
+        "predicted": 91.9,
+        "residual": 25.1
+      },
+      {
+        "actual": 9.0,
+        "predicted": 83.7,
+        "residual": -74.7
+      },
+      {
+        "actual": 4.0,
+        "predicted": 19.2,
+        "residual": -15.2
+      },
+      {
+        "actual": 132.0,
+        "predicted": 121.6,
+        "residual": 10.4
+      },
+      {
+        "actual": 104.0,
+        "predicted": 97.4,
+        "residual": 6.6
+      },
+      {
+        "actual": 0.0,
+        "predicted": 0.0,
+        "residual": 0.0
+      },
+      {
+        "actual": 105.0,
+        "predicted": 94.5,
+        "residual": 10.5
+      },
+      {
+        "actual": 122.0,
+        "predicted": 73.1,
+        "residual": 48.9
+      },
+      {
+        "actual": 13.0,
+        "predicted": 0.0,
+        "residual": 13.0
+      },
+      {
+        "actual": 108.0,
+        "predicted": 79.3,
+        "residual": 28.7
+      },
+      {
+        "actual": 2.0,
+        "predicted": 72.9,
+        "residual": -70.9
+      },
+      {
+        "actual": 13.0,
+        "predicted": 69.5,
+        "residual": -56.5
+      },
+      {
+        "actual": 2.0,
+        "predicted": 23.6,
+        "residual": -21.6
+      },
+      {
+        "actual": 2.0,
+        "predicted": 69.8,
+        "residual": -67.8
+      },
+      {
+        "actual": 9.0,
+        "predicted": 68.9,
+        "residual": -59.9
+      },
+      {
+        "actual": 11.0,
+        "predicted": 14.0,
+        "residual": -3.0
+      },
+      {
+        "actual": 139.0,
+        "predicted": 84.3,
+        "residual": 54.7
+      },
+      {
+        "actual": 124.0,
+        "predicted": 58.9,
+        "residual": 65.1
+      },
+      {
+        "actual": 106.0,
+        "predicted": 126.5,
+        "residual": -20.5
+      },
+      {
+        "actual": 173.0,
+        "predicted": 157.9,
+        "residual": 15.1
+      },
+      {
+        "actual": 65.0,
+        "predicted": 57.5,
+        "residual": 7.5
+      },
+      {
+        "actual": 113.0,
+        "predicted": 106.8,
+        "residual": 6.2
+      },
+      {
+        "actual": 151.0,
+        "predicted": 50.3,
+        "residual": 100.7
+      },
+      {
+        "actual": 6.0,
+        "predicted": 26.8,
+        "residual": -20.8
+      },
+      {
+        "actual": 136.0,
+        "predicted": 142.9,
+        "residual": -6.9
+      },
+      {
+        "actual": 10.0,
+        "predicted": 54.2,
+        "residual": -44.2
+      },
+      {
+        "actual": 79.0,
+        "predicted": 59.4,
+        "residual": 19.6
+      },
+      {
+        "actual": 122.0,
+        "predicted": 103.7,
+        "residual": 18.3
+      },
+      {
+        "actual": 6.0,
+        "predicted": 43.6,
+        "residual": -37.6
+      },
+      {
+        "actual": 92.0,
+        "predicted": 86.6,
+        "residual": 5.4
+      },
+      {
+        "actual": 168.0,
+        "predicted": 97.6,
+        "residual": 70.4
+      },
+      {
+        "actual": 115.0,
+        "predicted": 76.4,
+        "residual": 38.6
+      }
+    ],
+    "residual_histogram": [
+      {
+        "bin": "-200 to -100m",
+        "count": 3683,
+        "pct": 1.72
+      },
+      {
+        "bin": "-100 to -60m",
+        "count": 12984,
+        "pct": 6.06
+      },
+      {
+        "bin": "-60 to -40m",
+        "count": 12019,
+        "pct": 5.61
+      },
+      {
+        "bin": "-40 to -20m",
+        "count": 39743,
+        "pct": 18.55
+      },
+      {
+        "bin": "-20 to -10m",
+        "count": 26000,
+        "pct": 12.14
+      },
+      {
+        "bin": "-10 to 0m",
+        "count": 24470,
+        "pct": 11.42
+      },
+      {
+        "bin": "0 to 10m",
+        "count": 22240,
+        "pct": 10.38
+      },
+      {
+        "bin": "10 to 20m",
+        "count": 15980,
+        "pct": 7.46
+      },
+      {
+        "bin": "20 to 40m",
+        "count": 22476,
+        "pct": 10.49
+      },
+      {
+        "bin": "40 to 60m",
+        "count": 14509,
+        "pct": 6.77
+      },
+      {
+        "bin": "60 to 100m",
+        "count": 13755,
+        "pct": 6.42
+      },
+      {
+        "bin": "100 to 200m",
+        "count": 6017,
+        "pct": 2.81
+      }
+    ],
+    "residual_stats": {
+      "mean": -0.175,
+      "std": 46.575,
+      "median": -4.966,
+      "p05": -73.96,
+      "p95": 82.16
+    },
+    "error_buckets": [
+      {
+        "bucket": "0\u201315 min error",
+        "pct": 31.98
+      },
+      {
+        "bucket": "16\u201330 min error",
+        "pct": 26.59
+      },
+      {
+        "bucket": "31\u201360 min error",
+        "pct": 24.25
+      },
+      {
+        "bucket": ">60 min error",
+        "pct": 17.18
+      }
+    ]
+  },
+  "feature_importance": [
+    {
+      "feature": "late_incoming_rake",
+      "importance": 0.3844
+    },
+    {
+      "feature": "season_severity_score",
+      "importance": 0.1311
+    },
+    {
+      "feature": "season",
+      "importance": 0.073
+    },
+    {
+      "feature": "route_historical_ontime_pct",
+      "importance": 0.0574
+    },
+    {
+      "feature": "is_monsoon_season",
+      "importance": 0.0508
+    },
+    {
+      "feature": "track_doubled",
+      "importance": 0.0416
+    },
+    {
+      "feature": "train_type",
+      "importance": 0.0373
+    },
+    {
+      "feature": "zone_congestion_index",
+      "importance": 0.0307
+    },
+    {
+      "feature": "train_number",
+      "importance": 0.0169
+    },
+    {
+      "feature": "is_fog_risk",
+      "importance": 0.0169
+    },
+    {
+      "feature": "is_electrified",
+      "importance": 0.016
+    },
+    {
+      "feature": "traction_type",
+      "importance": 0.0138
+    },
+    {
+      "feature": "is_festival_season",
+      "importance": 0.0128
+    },
+    {
+      "feature": "is_rake_shared",
+      "importance": 0.0119
+    },
+    {
+      "feature": "has_lhb_coaches",
+      "importance": 0.0107
+    }
+  ],
+  "notes": "Trained independently using OrdinalEncoder fitted strictly on TRAIN (2018-2022)."
+}
